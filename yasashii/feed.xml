@@ -5,13 +5,29 @@
     <description>むずかしい経済ニュースを、台所のラジオ感覚で。50代60代の暮らしに関わるお金のニュースを3本、解説役のケンと聞き手のミナが毎朝15分、やさしい言葉でお届けします。土曜は今週のおさらい、日曜は来週の予定のご案内です。数字は暮らしのモノサシに翻訳。特定の金融商品をおすすめする番組ではありません。監修: 片岡FP事務所</description>
     <link>https://g1029202.github.io/podcast/yasashii</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 22:29:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:30:30 +0000</lastBuildDate>
     <atom:link href="https://g1029202.github.io/podcast/yasashii/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ゆるっとマネーニュース</itunes:author>
     <itunes:owner><itunes:name>ゆるっとマネーニュース</itunes:name><itunes:email>ns.3339y@gmail.com</itunes:email></itunes:owner>
     <itunes:image href="https://g1029202.github.io/podcast/yasashii/cover.jpg"/>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>#92 保険の会社にもしものことがあったら、守られるのは「積み立てのお金」の9割まで——NISAの今年の枠は受け渡しの日で決まる／今年の食べ物の値上げは2万368品目</title>
+      <description>1本目は、金融庁が12月15日に公表した保険の制度についての報告書をきっかけに、生命保険の会社が立ち行かなくなったとき、契約がどう守られるのかを、生命保険契約者保護機構の説明をもとに整理します（報告書は提案の段階で、何かが決まったわけではありません）。2本目は、NISAの今年の枠で買えるのは、年内に受け渡しが済む取引だけ、という年末の締め切りのお話です。日本の株は12月28日の月曜日の午後3時30分まで、投資信託は商品ごとに違います。3本目は、帝国データバンクの調べによる今年1年の食べ物の値上げ（2万368品目、平均の上がり幅は13%）の振り返りです。「ちょこっと解説」は、値上げの品目の数え方のクイズです。
+
+──────────
+当番組は 片岡FP事務所 の運営です。
+▼個別相談のご予約はこちら
+https://www.jicoo.com/t/vrIcyskAhnFn/e/Y8r9cYaTdZLo
+▼事務所サイト（お金のコラム・無料診断ツール）
+https://kataoka-fp.com/?utm_source=podcast&amp;utm_medium=yurutto</description>
+      <enclosure url="https://g1029202.github.io/podcast/yasashii/episodes/2026-12-21.mp3" length="10290860" type="audio/mpeg"/>
+      <guid isPermaLink="false">yurutto-money-news-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>857</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>#91 来週のカレンダー——あすから日本銀行の新しい金利、預金の金利が変わる日は銀行ごと／まとまった税金の決まり（家事の手伝いの税、生命保険の控除）／医療費は払った日で年が決まる</title>
       <description>日曜日のきょうは、来週の予定を先にのぞいておきます。1つ目は、12月21日から使われる日本銀行の新しい金利と、私たちの預金の金利が変わる日にちのお話です。大きな銀行の普通預金は0.5%から0.6%へ、使われるのは2027年2月1日からで、ネットの銀行の一部は1月1日から（時事通信・Impress Watchの報道で確認）。24日の総裁の講演、28日の会議の意見のまとめも紹介します（この先の金利は決めつけません）。2つ目は、12月18日にまとまった与党の税制改正大綱から、家事支援・ベビーシッターの税額控除（2028年からの支払い分・年50万円まで・20%）、23歳未満の子がいる場合の生命保険料控除の特例の1年延長、NISAの売った枠の扱い、結婚・子育て資金の一括贈与の終了を、大綱本文で確かめてお話しします（政府の閣議決定は12月下旬の見込みで、日にちは未公表です）。最後の「今月の締切」は、医療費控除は12月31日までに実際に払った医療費で数える、というお話です（国税庁の説明で確認）。
