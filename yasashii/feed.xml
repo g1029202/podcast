@@ -5,13 +5,33 @@
     <description>むずかしい経済ニュースを、台所のラジオ感覚で。50代60代の暮らしに関わるお金のニュースを3本、解説役のケンと聞き手のミナが毎朝15分、やさしい言葉でお届けします。土曜は今週のおさらい、日曜は来週の予定のご案内です。数字は暮らしのモノサシに翻訳。特定の金融商品をおすすめする番組ではありません。監修: 片岡FP事務所</description>
     <link>https://g1029202.github.io/podcast/yasashii</link>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:26:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:28:11 +0000</lastBuildDate>
     <atom:link href="https://g1029202.github.io/podcast/yasashii/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ゆるっとマネーニュース</itunes:author>
     <itunes:owner><itunes:name>ゆるっとマネーニュース</itunes:name><itunes:email>ns.3339y@gmail.com</itunes:email></itunes:owner>
     <itunes:image href="https://g1029202.github.io/podcast/yasashii/cover.jpg"/>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>#100 車の保険の目安が来年1月から平均14.4%上がる／ふるさと納税ワンストップ特例の締切／ニセ警察詐欺の被害額が3割増</title>
+      <description>きょうは3つのお話です。1本目は、自動車保険の保険料の目安（参考純率）が、2027年1月以降に始まる契約を見込んで平均14.4%引き上げられたお話。事故の割合は減っているのに、部品の高額化・工賃の上昇・代車料などで1回の修理代が重くなっています。実際の保険料は保険会社ごとに違うので、更新の案内が届いたら去年と並べて見てください。運転のしかた（急加速・急ブレーキの少なさ）で保険料が変わる区分も新しくできました。2本目は、ふるさと納税のワンストップ特例の書類の締切。寄附した翌年の1月10日に届いていることが基本で、自治体ごとに扱いが少し違います（例: 茨城県は紙1月12日必着・オンライン1月10日23時59分まで）。寄附先は5団体まで。3本目は、警察庁がまとめた11月末までの特殊詐欺の数字。ニセ警察詐欺の被害額は約1100億円で前年より約3割増え、1億円以上の被害の約8割が60代以上です。最後の「ちょこっと解説」は、確定申告をするとワンストップ特例は無効になる、というクイズでした。
+
+警察相談専用窓口 #9110／消費者ホットライン 188
+
+出典: 損害保険料率算出機構 https://www.giroj.or.jp/ratemaking/automobile/pdf/202606_announcement.pdf ／茨城県 https://www.pref.ibaraki.jp/somu/zeimu/kikaku/kifukin/onestop.html ／名古屋市 https://www.city.nagoya.jp/shisei/furusatonozei/1003647/1003648.html ／国税庁 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1155.htm ／警察庁 https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/261224/01.html
+
+──────────
+当番組は 片岡FP事務所 の運営です。
+▼個別相談のご予約はこちら
+https://www.jicoo.com/t/vrIcyskAhnFn/e/Y8r9cYaTdZLo
+▼事務所サイト（お金のコラム・無料診断ツール）
+https://kataoka-fp.com/?utm_source=podcast&amp;utm_medium=yurutto</description>
+      <enclosure url="https://g1029202.github.io/podcast/yasashii/episodes/2026-12-29.mp3" length="10218284" type="audio/mpeg"/>
+      <guid isPermaLink="false">yurutto-money-news-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>851</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>#99 マイナポータルの申請の仕組みに不正アクセス、国からパスワードを聞くことはありません／ことしのNISAの枠はきょうが最後</title>
       <description>きょうは2つのお話をじっくり。1本目は、マイナポータルから使う電子申請の仕組みへの不正アクセス。デジタル庁の発表では、名前や住所などが約30万人分、外に出た可能性があります（うちマイナンバー約0.9万人、口座番号約1.1万人。預金額などは出ていない）。デジタル庁からパスワードやカード情報をメールや電話で聞くことはありません。マイナンバーだけで個人の情報を引き出すことはできません。引っ越し・パスポート・年金などの申請と、公金受取口座の登録・変更は、2027年1月のできるだけ早い時期の再開を目指して止まっています（それまでは窓口・郵送）。2本目は、ことしのNISAの枠で日本の株を買えるのは12月28日（月）15時30分に注文が成立した分まで（大手ネット証券2社の案内）。枠が余っていても、詰め放題のように買わなくて大丈夫です。最後の「ちょこっと解説」は、有名人になりすました投資の広告。顔と声だけで本物と決めないでください（金融庁の注意喚起）。
