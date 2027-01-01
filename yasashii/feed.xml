@@ -5,13 +5,31 @@
     <description>むずかしい経済ニュースを、台所のラジオ感覚で。50代60代の暮らしに関わるお金のニュースを3本、解説役のケンと聞き手のミナが毎朝15分、やさしい言葉でお届けします。土曜は今週のおさらい、日曜は来週の予定のご案内です。数字は暮らしのモノサシに翻訳。特定の金融商品をおすすめする番組ではありません。監修: 片岡FP事務所</description>
     <link>https://g1029202.github.io/podcast/yasashii</link>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:27:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:25:53 +0000</lastBuildDate>
     <atom:link href="https://g1029202.github.io/podcast/yasashii/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>ゆるっとマネーニュース</itunes:author>
     <itunes:owner><itunes:name>ゆるっとマネーニュース</itunes:name><itunes:email>ns.3339y@gmail.com</itunes:email></itunes:owner>
     <itunes:image href="https://g1029202.github.io/podcast/yasashii/cover.jpg"/>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>#104 今週のおさらい：新しい年のお金の決まりは「自動で変わる」と「自分で動く」に分ける／お正月休みのお金の連絡は窓口が開くまで待つ／値上げと減税はレシートを並べて比べる</title>
+      <description>土曜日のきょうは、年をまたいだ一週間のおさらいです。1つ目は、新しい年から変わるお金の決まりを「自動で変わるもの」（1月のお給料からの新しい源泉徴収税額表、年金の天引き、防衛特別所得税が始まっても合計の割合は同じ）と「自分で動かないと変わらないもの」（iDeCoの掛金の変更手続き、ふるさと納税ワンストップ特例の書類は1月10日に届いていることが基本、去年受けた住宅取得資金の贈与の申告は2月1日〜3月15日）に分けて整理します。2つ目は、マイナポータルへの不正アクセス、ニセ警察詐欺、「お金が戻ります」の電話、銀行アプリの休止（報道では1月3日朝8時に再開予定）を、役所と銀行がお休みのお正月という一本の線でまとめます（警察相談 #9110／消費者ホットライン 188）。3つ目は、車の保険の目安の引き上げと1〜4月の食品値上げ4919品目、4月からの食べ物の消費税1%を並べ、働く人のお給料が値段に回ってくる流れを見ます。「ちょこっと解説」は、保険料の目安が14.4%上がったら自分の保険料も14.4%上がるか、のクイズです。
+
+出典: 国税庁「源泉所得税の改正のあらまし」 https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf ／国税庁「防衛特別所得税及び復興特別所得税の源泉徴収のあらまし」 https://www.nta.go.jp/publication/pamph/pdf/0026005-024_02.pdf ／国民年金基金連合会 https://www.ideco-koushiki.jp/library/pdf/notice202612-02.pdf ／名古屋市（ワンストップ特例） https://www.city.nagoya.jp/shisei/furusatonozei/1003647/1003648.html ／国税庁 No.4508 https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4508.htm ／デジタル庁 https://www.digital.go.jp/press/20261225_01 ／警察庁 https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/261224/01.html ／共同通信（みずほ銀ネットバンク年明け休止） https://www.beloud.com/news/154562345 ／帝国データバンク https://www.tdb.co.jp/report/economic/20261229-neage26y-all/ ／損害保険料率算出機構 https://www.giroj.or.jp/ratemaking/automobile/pdf/202606_announcement.pdf ／国税庁（飲食料品の消費税率引下げ） https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf ※ワンストップ特例の締切の扱いは自治体ごとに異なります。
+
+──────────
+当番組は 片岡FP事務所 の運営です。
+▼個別相談のご予約はこちら
+https://www.jicoo.com/t/vrIcyskAhnFn/e/Y8r9cYaTdZLo
+▼事務所サイト（お金のコラム・無料診断ツール）
+https://kataoka-fp.com/?utm_source=podcast&amp;utm_medium=yurutto</description>
+      <enclosure url="https://g1029202.github.io/podcast/yasashii/episodes/2027-01-02.mp3" length="10810700" type="audio/mpeg"/>
+      <guid isPermaLink="false">yurutto-money-news-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+      <itunes:duration>900</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>#103 家を買うお金の援助、税金がかからない決まりはきのうで期限／iDeCoの上限が上がっても掛金は自動で増えない／4月から食べ物の消費税が1%に</title>
       <description>あけましておめでとうございます。元日のきょうは、新しい年に変わるお金の決まりを三つお届けします。1本目は、父母・祖父母から家を買うお金をもらったときの贈与税の非課税。いまの決まりは2026年12月31日までの贈与が対象で、きのうで期限を迎えました（省エネ等住宅は1,000万円まで）。12月25日に閣議決定された税制改正の大綱には、子育て世帯等が良質な新築住宅を取得する場合の限度額を1,500万円とし、期限を3年延長する案が入っていますが、法律が成立するまでは案の段階です。去年この決まりを使って受け取った方は、2月1日から3月15日までに贈与税の申告が必要です。2本目は、iDeCoの掛金の上限が2026年12月分（2027年1月引き落とし分）から引き上げられたお話。会社員は企業年金と合わせて月6.2万円まで、自営業は国民年金基金と合わせて月7.5万円まで。第3号被保険者は変わりません。掛金を増やすには、加入している金融機関での手続きが必要です。3本目は、4月から2年間、飲食料品の消費税が1%（国・地方合計）になるお話。最後の「ちょこっと解説」は、新聞の定期購読は8%のまま、というクイズです。
